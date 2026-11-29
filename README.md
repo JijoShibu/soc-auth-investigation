@@ -1,6 +1,19 @@
 # Three failed sign-ins and a successful login
 
-[Try the 15-minute investigation](challenge.md) before reading the worked answer below.
+## Three-minute timeline check
+
+The sign-in dashboard lists B first. Did B actually happen first? Both rows are fictional, belong to the same account, and were recorded on 29 November 2026. Assume the portal and collector clocks are synchronized.
+
+| Record | Portal result | Event time as recorded | Collector received it (UTC) |
+|---|---|---|---|
+| B | Success | 14:32:40 +05:30 | 09:02:42 |
+| A | Failure | 09:01:10 +00:00 | 09:02:48 |
+
+**Which event happened first?** [Reply with its letter and UTC time](https://github.com/JijoShibu/soc-auth-investigation/issues/3), then [check the answer and timestamp field guide](exercises/timeline-check.md).
+
+## Fifteen-minute sign-in investigation
+
+[Try the nine-event worksheet](challenge.md) before reading the worked answer below.
 
 **Triage decision: verify the session with the account owner.** In this synthetic SOC exercise, `lab.alex` signed in successfully from `192.0.2.12` after three failures from that address in 2 minutes and 40 seconds. The events justify a follow-up. They do not identify the person who signed in.
 
