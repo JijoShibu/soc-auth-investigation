@@ -1,5 +1,9 @@
 # Three failed sign-ins and a successful login
 
+## False-alert triage exercise
+
+Two office gateways each show three failed sign-ins followed by a success. [Predict which success an IP-only rule would flag by mistake](exercises/false-alerts/README.md), then use the optional SQLite check to test your answer. [Share your reasoning in two lines](https://github.com/JijoShibu/soc-auth-investigation/issues/5).
+
 ## Three-minute timeline check
 
 The sign-in dashboard lists B first. Did B actually happen first? Both rows are fictional, belong to the same account, and were recorded on 29 November 2026. Assume the portal and collector clocks are synchronized.
