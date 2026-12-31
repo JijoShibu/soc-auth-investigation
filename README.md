@@ -1,5 +1,11 @@
 # Three failed sign-ins and a successful login
 
+## Shift-handoff exercise
+
+**Your shift ends at 14:15 UTC.** The ticket says “Riley got the alert. Follow up.” A sign-in succeeded at 14:06. The portal queued a notice at 14:07, but delivery is unknown. The 14:10 caller says they’re Riley. A directory callback is still pending. The incoming identity analyst owes an update by 14:30.
+
+[Rewrite the note in one sentence](https://github.com/JijoShibu/soc-auth-investigation/issues/6). Who acts next, what should they do, and which timestamp explains why? [See the full case and worked examples](exercises/shift-handoff/README.md).
+
 ## False-alert triage exercise
 
 Two office gateways each show three failed sign-ins followed by a success. [Predict which success an IP-only rule would flag by mistake](exercises/false-alerts/README.md), then use the optional SQLite check to test your answer. [Share your reasoning in two lines](https://github.com/JijoShibu/soc-auth-investigation/issues/5).
